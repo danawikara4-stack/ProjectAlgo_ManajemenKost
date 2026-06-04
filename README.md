@@ -1,17 +1,19 @@
-Sistem Manajemen Kost
-Program manajemen kost sederhana berbasis konsol, ditulis dalam C++.
+# ProjectAlgo_ManajemenKost
+Program manajemen kost berbasis konsol menggunakan C++.
 
-Fitur
-CRUD data kamar dan penghuni
-Pencarian dengan linear search
-Pengurutan dengan bubble sort
-Penyimpanan data ke file .dat
-Statistik pembayaran bulanan
+## Anggota
+- Dana Wikara Antafalih (123250218)
+- Adikia Wahyu Saputra (123250211)
 
-Fitur	Keterangan
-Manajemen Kamar	Tambah, tampil, dan hapus data kamar
-Manajemen Penghuni	Tambah, tampil, edit, dan hapus data penghuni
-Pembayaran	Input, tampil, hapus data bayar + statistik
-Linear Search	Cari penghuni by ID, cari kamar by nomor
-Bubble Sort	Urutkan penghuni A–Z dan kamar by harga
-File Handling	Simpan & muat data dari file .dat
+## Fitur
+- Kelola kamar dan penghuni
+- Cari data penghuni dan kamar
+- Urutkan data penghuni dan kamar
+- Catat pembayaran bulanan
+- Data tersimpan di file `.dat`
+
+## File
+- `main.cpp` — source code
+- `kamar.dat` — data kamar
+- `penghuni.dat` — data penghuni
+- `bayar.dat` — data pembayaran
